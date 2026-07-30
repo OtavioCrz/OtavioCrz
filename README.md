@@ -20,10 +20,12 @@ Atuo como responsável de TI e desenvolvimento na **Maria Pitanga Açaiteria**, 
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [Maria Pitanga Aldeota](https://github.com/OtavioCrz/Maria-Pitanga-Aldeota) | Site institucional em produção com domínio próprio | HTML, CSS, JS |
+| [Maria Pitanga Portugal](https://otaviocrz.github.io/LP-Maria-Pitanga-Portugal/) 🔗 | Landing page de captação de franqueados para a expansão da marca em Portugal | HTML, CSS, JS |
 | [João Bindá Nutrição](https://github.com/OtavioCrz/Landing-Page-Jo-o-Bind-) | Landing page premium com animações GSAP | React, Vite, GSAP |
 | [Floramazônia](https://github.com/OtavioCrz/Floramaz-nia-Web-Site) | Landing page B2B otimizada para conversão e SEO | Tailwind, Vite |
 | [Milton Almeida Advocacia](https://github.com/OtavioCrz/Landing-Page-Milton-Almeida-definitivo) | Site institucional com formulário integrado ao WhatsApp | HTML, CSS, JS |
+
+> 🔗 = projeto entregue a cliente, com código em repositório privado. Site publicado disponível para visualização.
 
 ### 📊 GitHub
 
